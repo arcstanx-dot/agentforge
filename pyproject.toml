@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentforge"
+version = "1.0.0"
+description = "Sovereign Memory & Loyal Execution Kernel: tiered temporal memory, instruction hierarchy, budgeted execution, measured revenue. Zero dependencies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["agents", "memory", "instruction-hierarchy", "prompt-engineering", "orchestration"]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
