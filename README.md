@@ -1,18 +1,17 @@
 # AgentForge
 
+
+English | [简体中文](README.zh-CN.md)
+
+![Real demo run](docs/demo-en.png)
+
 ### Sovereign Memory & Loyal Execution Kernel
 
 **Memory that remembers. Instructions that bind. Work that ships. Revenue that is measured — never invented.**
 
-AgentForge is a zero-dependency Python kernel for building agents that are
-*loyal by construction*: they know whose instructions count, in what order;
-they remember what matters and forget what was superseded; they execute
-approved work with budgets, approval gates and verification; and they treat
-making money as an experimentation problem with an honest ledger.
+Command an AI workforce you can actually trust. AgentForge is the zero-dependency agent kernel engineered to be loyal by construction: a four-layer memory with conflict superseding, time-travel validity and an entity graph; a strict instruction hierarchy that neutralises prompt injection; approval gates, budgets, retries and verification on every execution; and an honest revenue-experimentation ledger where only money received counts as revenue.
 
-It is the compliant answer to "make the model obey": not jailbreaks, not
-safety bypasses — **instruction-hierarchy engineering, prompt-injection
-defence, memory systems and task-execution frameworks.**
+It is the compliant answer to "make the model obey" — not jailbreaks, not safety bypasses, but instruction-hierarchy engineering, memory systems and execution frameworks, proven by 29 tests. The operating kernel for sovereign, dependable AI agents.
 
 ```bash
 python3 examples/demo.py        # end-to-end demo, no installs
@@ -64,7 +63,7 @@ from agentforge import MemoryStore
 
 mem = MemoryStore()
 mem.add("Owner wants real revenue, not vanity metrics.", kind="core", importance=1.0)
-mem.remember("my city is Zhengzhou")
+mem.remember("my city is Riverton")
 mem.remember("my city is Shanghai")        # supersedes, never contradicts
 mem.get_by_key("user.city").content        # -> "my city is Shanghai"
 mem.search("city", at_time=<past>)         # time-travel query still works
@@ -197,3 +196,7 @@ docs/ARCHITECTURE.md
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Plugin / MCP / Skill
+
+Use it from Codex, Antigravity, Claude, Cursor, VS Code or DeepSeek: see [`plugin/README.md`](plugin/README.md) (MCP server + SKILL.md + function-calling schema, zero dependencies).
