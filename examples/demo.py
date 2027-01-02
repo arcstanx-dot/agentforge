@@ -18,7 +18,7 @@ print("=" * 64)
 mem = MemoryStore()
 mem.add("The owner runs a one-person AI company and wants real revenue.",
         kind="core", importance=1.0, entities=["owner"])
-mem.remember("my city is Zhengzhou")
+mem.remember("my city is Riverton")
 mem.remember("I prefer concise reports with evidence")
 mem.add("Shipped a fishing mini-game; retention strong, exposure weak.",
         kind="episodic", entities=["owner"])
